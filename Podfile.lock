@@ -1,0 +1,29 @@
+PODS:
+  - Flutter (1.0.0)
+  - FlutterPluginRegistrant (0.0.1):
+    - Flutter
+    - hybrid_stack_manager
+  - hybrid_stack_manager (0.0.1):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `../../StudioProjects/hybrid_stack_manager/example/flutter_module/.ios/Flutter`)
+  - FlutterPluginRegistrant (from `../../StudioProjects/hybrid_stack_manager/example/flutter_module/.ios/Flutter/FlutterPluginRegistrant`)
+  - hybrid_stack_manager (from `../../StudioProjects/hybrid_stack_manager/example/flutter_module/.ios/.symlinks/plugins/hybrid_stack_manager/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: "../../StudioProjects/hybrid_stack_manager/example/flutter_module/.ios/Flutter"
+  FlutterPluginRegistrant:
+    :path: "../../StudioProjects/hybrid_stack_manager/example/flutter_module/.ios/Flutter/FlutterPluginRegistrant"
+  hybrid_stack_manager:
+    :path: "../../StudioProjects/hybrid_stack_manager/example/flutter_module/.ios/.symlinks/plugins/hybrid_stack_manager/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  FlutterPluginRegistrant: 638a649fad44a7795897ddd6fa7a02c94e8e6602
+  hybrid_stack_manager: 74b57716dd683c5d9644fada14ea64facaf743a2
+
+PODFILE CHECKSUM: 1c708576796ad9887486777f24dad068ac2bddbe
+
+COCOAPODS: 1.16.2
